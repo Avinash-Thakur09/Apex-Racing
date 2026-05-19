@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>APEX | Premium Motorsport Culture</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navbar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">APEX<span>RACING</span></a>
+            <ul class="nav-links">
+                <li><a href="#hero" class="active">Home</a></li>
+                <li><a href="#showcase">Showcase</a></li>
+                <li><a href="#categories">Disciplines</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Fullscreen Hero Section -->
+    <header id="hero" class="hero-section" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(10,10,12,1)), url('https://images.unsplash.com/photo-1616422285623-13ff0162193c?auto=format&fit=crop&q=80&w=1920');">
+        <div class="hero-content scroll-reveal">
+            <span class="hero-subtitle">REDEFINE YOUR LIMITS</span>
+            <h1 class="hero-title">PURE PERF<span class="text-accent">O</span>RMANCE</h1>
+            <p class="hero-description">Experience the visceral thrill of high-octane drift racing, brutal rally stages, and elite hypercars engineered for absolute dominance.</p>
+            <div class="hero-buttons">
+                <a href="#showcase" class="btn btn-primary">Explore Fleet</a>
+                <a href="#events" class="btn btn-secondary">View Schedule</a>
+            </div>
+        </div>
+        <div class="hero-overlay-grid"></div>
+    </header>
+
+    <!-- Featured Car Showcase -->
+    <section id="showcase" class="section showcase-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">THE SHOWCASE</h2>
+                <p class="section-subtitle">Precision-built speed monsters</p>
+            </div>
+            <div class="card-grid">
+                <!-- Card 1 -->
+                <div class="car-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1614162692292-7ac56d7f7f1e?auto=format&fit=crop&q=80&w=600" alt="Supercar">
+                        <span class="card-tag tag-blue">Hypercar</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Apex GT-R Concept</h3>
+                        <p>Twin-turbocharged architectural masterpiece pushing 1200hp to the asphalt.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-gauge"></i> 350 km/h</span>
+                            <span><i class="fa-solid fa-bolt"></i> 1.9s (0-100)</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="car-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1568605117036-5fe5e7bab0b7?auto=format&fit=crop&q=80&w=600" alt="Drift Car">
+                        <span class="card-tag tag-orange">Drift Spec</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Silvia S15 Pro-Drift</h3>
+                        <p>Engineered for continuous angle. High-angle steering geometry with 900whp.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-gauge"></i> 240 km/h</span>
+                            <span><i class="fa-solid fa-bolt"></i> Angle 65°</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="car-card scroll-reveal">
+                    <div class="card-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1605559424843-9e4c228bf1c2?auto=format&fit=crop&q=80&w=600" alt="Rally Car">
+                        <span class="card-tag tag-red">Rally Group B</span>
+                    </div>
+                    <div class="card-content">
+                        <h3>Quattro Evo II</h3>
+                        <p>All-wheel-drive legendary dirt eating monster built to challenge physics on gravel.</p>
+                        <div class="card-specs">
+                            <span><i class="fa-solid fa-gauge"></i> 220 km/h</span>
+                            <span><i class="fa-solid fa-bolt"></i> Anti-Lag Sys</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Racing Categories Sections -->
+    <section id="categories" class="categories-section">
+        <div class="category-block drift-block" style="background-image: linear-gradient(90deg, rgba(10,10,12,0.95) 30%, rgba(10,10,12,0.4)), url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=1200');">
+            <div class="category-inner scroll-reveal">
+                <h2 class="glow-text-orange">DRIFT</h2>
+                <h3>The Art of Friction</h3>
+                <p>Burning rubber, full lock counter-steering, and precise wall taps. Experience competitive drifting at its absolute zenith.</p>
+                <a href="#" class="btn-link-orange">Explore Circuit <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="category-block rally-block" style="background-image: linear-gradient(270deg, rgba(10,10,12,0.95) 30%, rgba(10,10,12,0.4)), url('https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&q=80&w=1200');">
+            <div class="category-inner scroll-reveal align-right">
+                <h2 class="glow-text-blue">RALLY</h2>
+                <h3>Unforgiving Terrain</h3>
+                <p>Blasting through dense forests, snow-packed hairpins, and treacherous desert ridges where margin for error is absolute zero.</p>
+                <a href="#" class="btn-link-blue">Explore Stages <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Performance Stats Section -->
+    <section class="stats-section">
+        <div class="container grid-4">
+            <div class="stat-box scroll-reveal">
+                <div class="stat-number" data-target="1500">0</div>
+                <div class="stat-label">Max Horsepower</div>
+            </div>
+            <div class="stat-box scroll-reveal">
+                <div class="stat-number" data-target="42">0</div>
+                <div class="stat-label">Global Tracks</div>
+            </div>
+            <div class="stat-box scroll-reveal">
+                <div class="stat-number" data-target="280">0</div>
+                <div class="stat-label">Active Racers</div>
+            </div>
+            <div class="stat-box scroll-reveal">
+                <div class="stat-number" data-target="18">0</div>
+                <div class="stat-label">Championships</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming Events Section -->
+    <section id="events" class="section events-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">RACE CALENDAR</h2>
+                <p class="section-subtitle">Catch the live asphalt demolition</p>
+            </div>
+            <div class="events-list">
+                <!-- Event 1 -->
+                <div class="event-row scroll-reveal">
+                    <div class="event-date">
+                        <span class="day">24</span>
+                        <span class="month">JUN</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Midnight Tokyo Drift Showdown</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Daikoku PA, Japan</p>
+                    </div>
+                    <div class="event-status status-live">REGISTRATION OPEN</div>
+                    <a href="#" class="btn btn-secondary btn-sm">Tickets</a>
+                </div>
+                <!-- Event 2 -->
+                <div class="event-row scroll-reveal">
+                    <div class="event-date">
+                        <span class="day">12</span>
+                        <span class="month">JUL</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Acropolis Dirt Assault</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Central Greece Rally Stages</p>
+                    </div>
+                    <div class="event-status">UPCOMING</div>
+                    <a href="#" class="btn btn-secondary btn-sm">Tickets</a>
+                </div>
+                <!-- Event 3 -->
+                <div class="event-row scroll-reveal">
+                    <div class="event-date">
+                        <span class="day">05</span>
+                        <span class="month">AUG</span>
+                    </div>
+                    <div class="event-details">
+                        <h3>Hypercar Apex Invitationals</h3>
+                        <p><i class="fa-solid fa-location-dot"></i> Nürburgring Nordschleife, Germany</p>
+                    </div>
+                    <div class="event-status">SOLD OUT</div>
+                    <a href="#" class="btn btn-secondary btn-sm disabled">Sold Out</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Image Gallery Section -->
+    <section id="gallery" class="section gallery-section">
+        <div class="container-fluid">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">THE METRIC GALLERY</h2>
+                <p class="section-subtitle">Visual adrenaline frame by frame</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1542282088-fe8426682b8f?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+                <!-- <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1562591188-12c14997015b?auto=format&fit=crop&q=80&w=600" alt="Car"></div> -->
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1553440569-bcc63803a83d?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+                <div class="gallery-item scroll-reveal"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?auto=format&fit=crop&q=80&w=600" alt="Car"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <h2 class="section-title">DRIVER VOICES</h2>
+                <p class="section-subtitle">Real feedback from the cockpit</p>
+            </div>
+            <div class="card-grid">
+                <div class="testimonial-card scroll-reveal">
+                    <p class="quote">"The mechanical builds featured here are absolute elite tier. The track data updates keep us dialed in before every time attack event."</p>
+                    <div class="driver-info">
+                        <h5>Marcus Vance</h5>
+                        <span>Pro Drift Competitor</span>
+                    </div>
+                </div>
+                <div class="testimonial-card scroll-reveal">
+                    <p class="quote">"An ultimate digital home for genuine petrolheads. The imagery capturing community cars matches the exact raw grit of actual racing."</p>
+                    <div class="driver-info">
+                        <h5>Elena Rostova</h5>
+                        <span>WRC Privateer Driver</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container grid-2">
+            <div class="contact-info scroll-reveal">
+                <h2>JOIN THE <br><span class="text-accent">INNER CIRCLE</span></h2>
+                <p>Sign up to receive private track invitations, build break-downs, and exclusive updates directly from the Apex paddock team.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-discord"></i></a>
+                </div>
+            </div>
+            <div class="contact-form-wrapper scroll-reveal">
+                <form class="contact-form">
+                    <div class="form-group">
+                        <input type="text" placeholder="Pilot Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email Address" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message/Fleet Profile" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Submit Transmission</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 APEX RACING INC. Engineered for the lawless. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Vanilla Javascript -->
+    <script src="script.js"></script>
+</body>
+</html>
